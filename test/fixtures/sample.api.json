@@ -1,0 +1,23 @@
+{
+  "/users": [
+    { "id": 1, "name": "Alice Johnson", "email": "alice@example.com", "role": "admin", "active": true },
+    { "id": 2, "name": "Bob Smith",     "email": "bob@example.com",   "role": "user",  "active": true },
+    { "id": 3, "name": "Charlie Brown", "email": "charlie@example.com","role": "user",  "active": false }
+  ],
+  "/posts": [
+    { "id": "p1", "title": "Hello World",     "body": "My first post",      "userId": 1, "published": true  },
+    { "id": "p2", "title": "Getting Started", "body": "Here is how...",     "userId": 1, "published": true  },
+    { "id": "p3", "title": "Draft Post",      "body": "Work in progress...", "userId": 2, "published": false }
+  ],
+  "/products": [
+    { "id": "prod-a", "name": "Widget Pro",  "price": 29.99, "stock": 100, "category": "tools" },
+    { "id": "prod-b", "name": "Gadget Plus", "price": 49.99, "stock": 0,   "category": "electronics" }
+  ],
+  "/comments": [
+    { "id": 1, "postId": "p1", "author": "Bob",     "text": "Great post!",  "likes": 5 },
+    { "id": 2, "postId": "p1", "author": "Charlie", "text": "Well written", "likes": 2 },
+    { "id": 3, "postId": "p2", "author": "Alice",   "text": "Very helpful", "likes": 8 }
+  ]
+}
+
+

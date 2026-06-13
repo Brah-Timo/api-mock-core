@@ -1,0 +1,109 @@
+{
+  "name": "api-mock-core",
+  "version": "1.6.0",
+  "description": "Instant mock REST server from a JSON file. Zero config, zero wait. Built for frontend developers who can't wait for the backend.",
+  "keywords": [
+    "mock",
+    "api",
+    "rest",
+    "server",
+    "json",
+    "frontend",
+    "development",
+    "fake",
+    "stub",
+    "prototyping",
+    "cli",
+    "localhost",
+    "http",
+    "express",
+    "rapid-prototyping",
+    "mock-server",
+    "json-server",
+    "api-stub",
+    "offline-development"
+  ],
+  "author": {
+    "name": "Timsoft DZ",
+    "email": "hello@timsoftdz.dev",
+    "url": "https://timsoftdz.dev"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Brah-Timo/api-mock-core#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brah-Timo/api-mock-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Brah-Timo/api-mock-core/issues"
+  },
+  "main": "src/server/index.js",
+  "bin": {
+    "api-mock-core": "bin/api-mock-core.js"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/api-mock-core.js",
+    "dev": "nodemon bin/api-mock-core.js api.json --watch",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "test:unit": "jest test/unit --coverage",
+    "test:integration": "jest test/integration",
+    "lint": "eslint src/ bin/ --ext .js",
+    "lint:fix": "eslint src/ bin/ --ext .js --fix",
+    "format": "prettier --write \"src/**/*.js\" \"bin/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"bin/**/*.js\"",
+    "validate": "node bin/api-mock-core.js validate"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "chokidar": "^3.5.3",
+    "commander": "^11.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "fs-extra": "^11.2.0",
+    "morgan": "^1.10.0",
+    "ora": "^5.4.1",
+    "uuid": "^9.0.1",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "nodemon": "^3.0.3",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "@types/jest": "^29.5.12"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/pro/**/*.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 40,
+        "functions": 45,
+        "lines": 40,
+        "statements": 40
+      }
+    },
+    "testMatch": [
+      "**/test/**/*.test.js"
+    ]
+  }
+}
+
+

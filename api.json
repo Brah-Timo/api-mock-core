@@ -1,0 +1,148 @@
+{
+  "/users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?u=alice",
+      "active": true,
+      "createdAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "role": "user",
+      "avatar": "https://i.pravatar.cc/150?u=bob",
+      "active": true,
+      "createdAt": "2024-02-20T14:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "role": "user",
+      "avatar": "https://i.pravatar.cc/150?u=charlie",
+      "active": false,
+      "createdAt": "2024-03-05T09:15:00Z"
+    }
+  ],
+
+  "/posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with api-mock-core",
+      "slug": "getting-started",
+      "body": "api-mock-core lets you create a full REST API from a single JSON file...",
+      "authorId": 1,
+      "tags": ["tutorial", "api", "mock"],
+      "published": true,
+      "views": 1240,
+      "createdAt": "2024-01-20T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Filtering Techniques",
+      "slug": "advanced-filtering",
+      "body": "Use query parameters to filter, sort, and paginate your data...",
+      "authorId": 1,
+      "tags": ["api", "filtering"],
+      "published": true,
+      "views": 870,
+      "createdAt": "2024-02-10T08:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Work in Progress",
+      "slug": "wip",
+      "body": "Draft content here...",
+      "authorId": 2,
+      "tags": ["draft"],
+      "published": false,
+      "views": 0,
+      "createdAt": "2024-03-01T16:45:00Z"
+    }
+  ],
+
+  "/products": [
+    {
+      "id": "prod-001",
+      "name": "Widget Pro",
+      "description": "The best widget you'll ever buy",
+      "price": 29.99,
+      "currency": "USD",
+      "stock": 150,
+      "category": "tools",
+      "sku": "WGT-PRO-001",
+      "rating": 4.7,
+      "inStock": true,
+      "imageUrl": "https://picsum.photos/seed/widget/300/200"
+    },
+    {
+      "id": "prod-002",
+      "name": "Gadget Ultra",
+      "description": "High-tech gadget for professionals",
+      "price": 149.99,
+      "currency": "USD",
+      "stock": 42,
+      "category": "electronics",
+      "sku": "GDG-ULT-002",
+      "rating": 4.5,
+      "inStock": true,
+      "imageUrl": "https://picsum.photos/seed/gadget/300/200"
+    },
+    {
+      "id": "prod-003",
+      "name": "Legacy Tool",
+      "description": "Discontinued but still works",
+      "price": 9.99,
+      "currency": "USD",
+      "stock": 0,
+      "category": "tools",
+      "sku": "LGC-TL-003",
+      "rating": 3.2,
+      "inStock": false,
+      "imageUrl": "https://picsum.photos/seed/legacy/300/200"
+    }
+  ],
+
+  "/comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "authorId": 2,
+      "author": "Bob Smith",
+      "text": "Great introduction! Very clear and easy to follow.",
+      "likes": 12,
+      "createdAt": "2024-01-21T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "authorId": 3,
+      "author": "Charlie Brown",
+      "text": "This saved me so much time. Highly recommended!",
+      "likes": 8,
+      "createdAt": "2024-01-22T14:30:00Z"
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "authorId": 2,
+      "author": "Bob Smith",
+      "text": "The filtering examples are super helpful.",
+      "likes": 5,
+      "createdAt": "2024-02-11T10:15:00Z"
+    }
+  ],
+
+  "/categories": [
+    { "id": 1, "name": "Technology",  "slug": "technology",  "color": "#3B82F6", "icon": "💻" },
+    { "id": 2, "name": "Design",      "slug": "design",      "color": "#EC4899", "icon": "🎨" },
+    { "id": 3, "name": "Business",    "slug": "business",    "color": "#10B981", "icon": "📊" },
+    { "id": 4, "name": "Science",     "slug": "science",     "color": "#F59E0B", "icon": "🔬" }
+  ]
+}
+
+
